@@ -1,0 +1,186 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f4f6fb;
+    color: #202b3c;
+}
+
+header {
+    background: linear-gradient(120deg, #253b80, #536dce);
+    color: white;
+    text-align: center;
+    padding: 28px 15px;
+}
+
+header h1 {
+    margin: 0 0 8px;
+    font-size: 27px;
+}
+
+header p {
+    margin: 0;
+}
+
+.container {
+    width: 93%;
+    max-width: 1000px;
+    margin: 24px auto;
+}
+
+.stats {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 13px;
+    margin-bottom: 18px;
+}
+
+.stat, .panel {
+    background: white;
+    border-radius: 12px;
+    padding: 19px;
+    box-shadow: 0 3px 14px rgba(0,0,0,0.07);
+}
+
+.stat strong {
+    display: block;
+    font-size: 27px;
+    color: #354da1;
+    margin-top: 6px;
+}
+
+.status {
+    font-size: 19px !important;
+}
+
+.panel {
+    margin-bottom: 18px;
+}
+
+.panel h2 {
+    margin: 0 0 16px;
+    color: #30458e;
+}
+
+.form-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 13px;
+}
+
+label {
+    display: block;
+    font-weight: bold;
+    font-size: 14px;
+    margin-bottom: 6px;
+}
+
+input, select {
+    width: 100%;
+    padding: 11px;
+    border: 1px solid #cbd3e2;
+    border-radius: 7px;
+    font-size: 15px;
+    background: white;
+}
+
+button {
+    border: 0;
+    border-radius: 7px;
+    padding: 11px 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.primary {
+    background: #354da1;
+    color: white;
+    margin-top: 15px;
+}
+
+.primary:hover {
+    background: #253b80;
+}
+
+#search {
+    margin-bottom: 13px;
+}
+
+.table-wrap {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 650px;
+}
+
+th, td {
+    text-align: left;
+    padding: 12px;
+    border-bottom: 1px solid #e7eaf1;
+}
+
+th {
+    background: #edf0fa;
+    color: #30458e;
+}
+
+.cancel {
+    background: #e34b55;
+    color: white;
+    padding: 7px 10px;
+}
+
+#empty {
+    text-align: center;
+    color: #778196;
+    padding: 20px;
+}
+
+.pass {
+    border: 2px dashed #536dce;
+    border-radius: 10px;
+    padding: 16px;
+    margin-top: 15px;
+    background: #f7f8ff;
+}
+
+.pass h3 {
+    color: #30458e;
+    margin-top: 0;
+}
+
+.pass p {
+    margin: 7px 0;
+}
+
+footer {
+    text-align: center;
+    color: #788196;
+    padding: 15px;
+}
+
+@media (max-width: 600px) {
+    .form-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .stats {
+        grid-template-columns: 1fr;
+    }
+
+    header h1 {
+        font-size: 22px;
+    }
+}
+
+@media print {
+    header, .stats, footer {
+        display: none !important;
+    }
+}
